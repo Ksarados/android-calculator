@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:gravity="center"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/operation"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textColor="@color/white"
+            android:gravity="end"
+            android:textSize="50sp"
+            android:ellipsize="start"
+            android:text=""
+            android:hint="0"
+            android:singleLine="true"/>
+
+        <TextView
+            android:id="@+id/result"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textColor="@color/white"
+            android:gravity="end"
+            android:textSize="30sp"
+            android:ellipsize="start"
+            android:text=""
+            android:singleLine="true"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:text="sqrt"
+                android:id="@+id/b_sqrt"
+                style="@style/Operations_Sci">
+
+            </TextView>
+
+            <TextView
+                android:text="log2"
+                android:id="@+id/b_log2"
+                style="@style/Operations_Sci">
+
+            </TextView>
+
+            <TextView
+                android:text="ln"
+                android:id="@+id/b_ln"
+                style="@style/Operations_Sci">
+
+            </TextView>
+
+            <TextView
+                android:text="("
+                android:id="@+id/b_leftb"
+                style="@style/Operations_Sci">
+
+            </TextView>
+
+            <TextView
+                android:text=")"
+                android:id="@+id/b_rightb"
+                style="@style/Operations_Sci">
+
+            </TextView>
+
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="x^y"
+            android:id="@+id/b_xy"
+            style="@style/Operations_Sci">
+
+        </TextView>
+
+        <TextView
+            android:text="AC"
+            android:id="@+id/b_ac"
+            style="@style/Operation">
+
+        </TextView>
+
+        <TextView
+            android:text="back"
+            android:id="@+id/b_back"
+            style="@style/Operation">
+
+        </TextView>
+
+        <TextView
+            android:text="%"
+            android:id="@+id/b_percent"
+            style="@style/Operation">
+
+        </TextView>
+
+        <TextView
+            android:text="/"
+            android:id="@+id/b_divide"
+            style="@style/Operation">
+
+        </TextView>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="sin"
+            android:id="@+id/b_sin"
+            style="@style/Operations_Sci">
+
+        </TextView>
+
+        <TextView
+            android:text="7"
+            android:id="@+id/b_7"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="8"
+            android:id="@+id/b_8"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="9"
+            android:id="@+id/b_9"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="*"
+            android:id="@+id/b_multiplication"
+            style="@style/Operation">
+
+        </TextView>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="cos"
+            android:id="@+id/b_cos"
+            style="@style/Operations_Sci">
+
+        </TextView>
+
+        <TextView
+            android:text="4"
+            android:id="@+id/b_4"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="5"
+            android:id="@+id/b_5"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="6"
+            android:id="@+id/b_6"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="-"
+            android:id="@+id/b_minus"
+            style="@style/Operation">
+
+        </TextView>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="pi"
+            android:id="@+id/b_pi"
+            style="@style/Operations_Sci">
+
+        </TextView>
+
+        <TextView
+            android:text="1"
+            android:id="@+id/b_1"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="2"
+            android:id="@+id/b_2"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="3"
+            android:id="@+id/b_3"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="+"
+            android:id="@+id/b_plus"
+            style="@style/Operation">
+
+        </TextView>
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:text="e"
+            android:id="@+id/b_e"
+            style="@style/Operations_Sci">
+
+        </TextView>
+
+        <TextView
+            android:text="000"
+            android:id="@+id/b_000"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="."
+            android:id="@+id/b_dot"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="0"
+            android:id="@+id/b_0"
+            style="@style/Numbers">
+
+        </TextView>
+
+        <TextView
+            android:text="="
+            android:id="@+id/b_result"
+            style="@style/Numbers"
+            android:background="@color/color_equal"
+            android:textColor="@color/white">
+
+        </TextView>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
